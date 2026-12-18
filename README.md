@@ -1,3 +1,5 @@
+[About Kotte and the Scalable Game Worlds course](TEACHING.md)
+
 # Bomberman World — [your game title]
 
 **Student:** [your name]
