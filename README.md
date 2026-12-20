@@ -1,4 +1,6 @@
-[About Kotte and the Scalable Game Worlds course](TEACHING.md)
+> **Kotte** is a small C++26 and raylib engine I use to teach [Scalable Game Worlds in C++](https://www.uu.se/en/study/course?query=5SD820) at Uppsala University. **[Read about Kotte and the course](TEACHING.md).**
+>
+> The rest of this page is the README template for students’ final projects. *Students: delete this note and fill in the template below.*
 
 # Bomberman World — [your game title]
 
